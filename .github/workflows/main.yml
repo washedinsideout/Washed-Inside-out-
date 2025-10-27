@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inside Out: New Faith, Deep Healing. Stop Faking It.</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Configure Tailwind for custom colors and Inter font -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'primary-blue': '#10567A', // Deep, comforting blue
+                        'secondary-gold': '#FFD700', // Accent gold/yellow (for popping CTAs)
+                        'background-light': '#F8F9FA', // Off-white/light gray
+                        'accent-soft': '#CCE5FF', // Very light blue for card backgrounds
+                        'danger-red': '#E53E3E', // For emotional urgency
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <style>
+        body { font-family: 'Inter', sans-serif; background-color: #F8F9FA; }
+        .hero-gradient { background: linear-gradient(180deg, #10567A 0%, #176B87 100%); }
+        .interactive-card { transition: transform 0.3s ease, box-shadow 0.3s ease; }
+        .interactive-card:hover { transform: translateY(-5px); box-shadow: 0 15px 25px -5px rgba(0, 0, 0, 0.2); }
+        /* Animation for the viral share button */
+        @keyframes pulse-gold {
+            0%, 100% { box-shadow: 0 0 0 0 rgba(255, 215, 0, 0.7); }
+            70% { box-shadow: 0 0 0 10px rgba(255, 215, 0, 0); }
+        }
+        .pulse-on-load { animation: pulse-gold 2s infinite; }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- Header & Navigation -->
+    <header class="bg-white shadow-xl sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3 flex justify-between items-center">
+            <h1 class="text-2xl font-black text-primary-blue tracking-wider">
+                INSIDE OUT
+            </h1>
+            <a href="#guide-cta" class="sm:hidden bg-secondary-gold text-primary-blue font-bold py-2 px-4 text-sm rounded-full shadow-md hover:bg-yellow-400 transition duration-150">
+                FREE GUIDE!
+            </a>
+            <nav class="space-x-6 text-sm font-semibold hidden sm:flex">
+                <a href="#new-faith" class="text-primary-blue hover:text-danger-red transition duration-150">The 365 Plan</a>
+                <a href="#inner-healing" class="text-primary-blue hover:text-danger-red transition duration-150">Unstuck Recovery</a>
+                <a href="#stories" class="text-primary-blue hover:text-danger-red transition duration-150">Real Stories</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section: High-Impact Value Proposition -->
+    <section class="hero-gradient text-white py-16 md:py-28 text-center rounded-b-3xl shadow-2xl">
+        <div class="max-w-5xl mx-auto px-4">
+            <h2 class="text-4xl sm:text-6xl lg:text-7xl font-extrabold mb-4 leading-tight">
+                NEW FAITH. DEEP HEALING.
+                <span class="block text-secondary-gold mt-2">STOP FAKING IT.</span>
+            </h2>
+            <p class="text-xl sm:text-2xl font-light opacity-90 mb-10 max-w-3xl mx-auto">
+                For the person who found Christ this year and is ready to let Him clean up the *real* mess—from the inside out. **No more pretending you're fine.**
+            </p>
+            <a id="guide-cta" href="#" class="inline-block bg-secondary-gold text-primary-blue font-black py-4 px-10 text-lg rounded-full shadow-2xl hover:bg-yellow-400 transition duration-300 transform hover:scale-105 pulse-on-load">
+                GRAB YOUR FREE 7-DAY STARTER GUIDE
+            </a>
+        </div>
+    </section>
+
+    <!-- Section 1: The New Path (Building Relationship) -->
+    <section id="new-faith" class="py-16 md:py-20">
+        <h3 class="text-3xl sm:text-5xl font-extrabold text-primary-blue text-center mb-4">
+            The First 365 Days: Your Relationship Quick-Start
+        </h3>
+        <p class="text-center text-gray-600 max-w-4xl mx-auto mb-16 text-lg">
+            Forget complex theology. This is the simple, practical roadmap for a faith that actually sticks in the middle of chaos.
+        </p>
+
+        <div class="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto">
+            <!-- Card 1: The Prayer Shortcut -->
+            <div class="interactive-card bg-white p-8 rounded-2xl shadow-xl border-t-8 border-secondary-gold">
+                <div class="text-4xl mb-4 text-primary-blue">💬</div>
+                <h4 class="text-2xl font-black text-primary-blue mb-3">The Prayer Shortcut</h4>
+                <p class="text-gray-700 font-medium">Stop reciting lines. **Prayer is just honest complaining and sincere gratitude.** Talk to Him like you'd text your best friend. Start with "God, I don't feel like praying, but I'm here."</p>
+            </div>
+            <!-- Card 2: 5-Minute Scripture Strategy -->
+            <div class="interactive-card bg-white p-8 rounded-2xl shadow-xl border-t-8 border-secondary-gold">
+                <div class="text-4xl mb-4 text-primary-blue">💡</div>
+                <h4 class="text-2xl font-black text-primary-blue mb-3">5-Minute Scripture Strategy</h4>
+                <p class="text-gray-700 font-medium">Don't read the Bible cover-to-cover yet. Just read **5 verses a day in John or Romans** and ask, "What is one thing I can apply today?" Consistency beats intensity.</p>
+            </div>
+            <!-- Card 3: The Forgiveness Loop -->
+            <div class="interactive-card bg-white p-8 rounded-2xl shadow-xl border-t-8 border-secondary-gold">
+                <div class="text-4xl mb-4 text-primary-blue">🔄</div>
+                <h4 class="text-2xl font-black text-primary-blue mb-3">The Forgiveness Loop</h4>
+                <p class="text-gray-700 font-medium">When you mess up (and you will), God's response is forgiveness, not shame. **Confess fast, accept the grace faster.** Don't let guilt be a reason to quit.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 2: Inside Out (Recovery and Cleansing) - High Contrast -->
+    <section id="inner-healing" class="py-16 md:py-20 bg-accent-soft rounded-3xl mt-12 shadow-inner">
+        <h3 class="text-3xl sm:text-5xl font-extrabold text-primary-blue text-center mb-4">
+            Unstuck: The Inside-Out Recovery Roadmap
+        </h3>
+        <p class="text-center text-gray-700 max-w-4xl mx-auto mb-16 text-lg">
+            Your faith and your healing are inseparable. Here's how you let Christ detox the habits and thought patterns that keep you small.
+        </p>
+
+        <div class="grid md:grid-cols-2 gap-8 max-w-5xl mx-auto px-4">
+            <!-- Card 4: Identify the Lie -->
+            <div class="interactive-card bg-white p-8 rounded-2xl shadow-xl border-l-4 border-danger-red">
+                <div class="text-4xl mb-4 text-danger-red">🛑</div>
+                <h4 class="text-2xl font-black text-primary-blue mb-3">Identify the Core Lie</h4>
+                <p class="text-gray-700 font-medium">Every addiction and bad habit starts with a lie about your worth. Identify the lie (e.g., "I'm not enough," "I deserve this escape") and replace it with the **Truth** of Christ.</p>
+            </div>
+            <!-- Card 5: The Accountability Code -->
+            <div class="interactive-card bg-white p-8 rounded-2xl shadow-xl border-l-4 border-danger-red">
+                <div class="text-4xl mb-4 text-danger-red">🔑</div>
+                <h4 class="text-2xl font-black text-primary-blue mb-3">The Accountability Code</h4>
+                <p class="text-gray-700 font-medium">Recovery thrives in community and dies in isolation. Get one person—a sponsor, a friend, a mentor—who knows your struggle and **who you give permission to call you out.**</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- New Section: Social Proof/Testimonials -->
+    <section id="stories" class="py-16 md:py-20">
+        <h3 class="text-3xl sm:text-4xl font-extrabold text-primary-blue text-center mb-4">
+            Real Stories. Real Change.
+        </h3>
+        <p class="text-center text-gray-600 max-w-3xl mx-auto mb-12 text-lg">
+            Hear from others who were right where you are 12 months ago.
+        </p>
+
+        <div class="max-w-5xl mx-auto grid md:grid-cols-3 gap-6 px-4">
+            <!-- Testimonial 1 -->
+            <div class="bg-white p-6 rounded-xl shadow-2xl border-b-4 border-primary-blue">
+                <p class="italic text-gray-800 mb-4">"I used to feel like a fraud every Sunday. This site taught me how to put down the fake masks and let Jesus work on the broken stuff. I’m free."</p>
+                <p class="font-bold text-sm text-primary-blue">— Sarah M., 18 Months Clean</p>
+            </div>
+            <!-- Testimonial 2 (Central and most important) -->
+            <div class="bg-white p-6 rounded-xl shadow-2xl border-b-4 border-secondary-gold transform scale-105">
+                <p class="italic text-lg text-primary-blue font-semibold mb-4">"It’s not just about stopping a bad thing, it's about starting a relationship. The 7-Day Guide was the kickstart I desperately needed."</p>
+                <p class="font-bold text-sm text-secondary-gold">— John R., New Believer</p>
+            </div>
+            <!-- Testimonial 3 -->
+            <div class="bg-white p-6 rounded-xl shadow-2xl border-b-4 border-primary-blue">
+                <p class="italic text-gray-800 mb-4">"For two years, I struggled in silence. This community showed me the intersection of grace and responsibility. It saved my marriage."</p>
+                <p class="font-bold text-sm text-primary-blue">— Michael T., One Year In</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final Viral CTA Section -->
+    <section class="bg-danger-red py-16 md:py-20 mt-12 rounded-t-3xl text-center text-white shadow-2xl">
+        <h3 class="text-3xl sm:text-5xl font-black mb-4">
+            DON'T KEEP THIS TO YOURSELF.
+        </h3>
+        <p class="text-xl font-light mb-8 max-w-4xl mx-auto">
+            If this message helped you, it will help someone else who is trying to heal and connect with God. Be the link they need.
+        </p>
+        <div class="space-y-4 sm:space-y-0 sm:space-x-6 flex flex-col sm:flex-row justify-center">
+            <a href="#" class="inline-block bg-white text-danger-red font-black py-3 px-8 text-lg rounded-full shadow-lg hover:bg-gray-200 transition duration-300 transform hover:scale-105">
+                SHARE ON SOCIAL MEDIA
+            </a>
+            <a href="#" class="inline-block bg-secondary-gold text-primary-blue font-black py-3 px-8 text-lg rounded-full shadow-lg hover:bg-yellow-400 transition duration-300 transform hover:scale-105">
+                FIND YOUR ACCOUNTABILITY PARTNER
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-primary-blue text-white py-10">
+        <div class="max-w-7xl mx-auto px-4 text-center">
+            <p class="text-lg font-semibold mb-2">You are seen, you are loved, and you are not alone.</p>
+            <p class="text-sm opacity-75">
+                Need to talk? Our virtual chat support is available 24/7. | © 2025 Inside Out.
+            </p>
+        </div>
+    </footer>
+
+</body>
+</html>
+
